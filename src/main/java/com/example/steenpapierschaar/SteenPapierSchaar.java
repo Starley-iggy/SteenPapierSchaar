@@ -61,7 +61,6 @@ public class SteenPapierSchaar {
             System.out.println("You: " + playerScore);
             System.out.println("Computer: " + computerScore);
             System.out.println("--------------------------\n");
-
         }
 
         //Bepaal eindwinnaar
